@@ -1,6 +1,9 @@
 A MONSTER'S EXPEDITION VR - Simple VR mod
 ==================================
 
+<img width="1024" height="1536" alt="A Monster’s VR Expedition" src="https://github.com/user-attachments/assets/2323d9ea-ac58-4ba5-a440-50eb00a390f9" />
+
+
 Install
 -
 unzip to game folder, only tested with virtual desktop XR,
